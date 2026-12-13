@@ -1,0 +1,63 @@
+/* The look of your page. Change a value, save, refresh, see what happens. */
+
+:root {
+  /* YOUR TURN: pick your own colors. Try a site like a color picker and paste the codes. */
+  --accent: #0076CE;
+  --accent-2: #1DE9B6;
+  --ink: #14202E;
+  --muted: #5B6878;
+  --paper: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+main {
+  max-width: 680px;      /* keeps lines short and easy to read */
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+h1 {
+  /* YOUR TURN: make the headline bigger and bolder. Try 48px and weight 800. */
+  font-size: 32px;
+  line-height: 1.1;
+  margin: 8px 0 16px;
+}
+
+.lead { font-size: 20px; color: var(--muted); }
+
+.button {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--accent-2);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+section { margin-top: 56px; }
+h2 { font-size: 22px; }
+
+.shipped { list-style: none; padding: 0; }
+.shipped li { padding: 12px 0; border-bottom: 1px solid #E3EAF1; }
+.shipped span { font-weight: 700; color: var(--accent); margin-right: 12px; }
+
+footer { text-align: center; color: var(--muted); font-size: 13px; padding: 40px; }
