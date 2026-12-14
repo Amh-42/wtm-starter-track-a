@@ -46,9 +46,10 @@ AGENTS.md           tells any AI agent your track, week and how to teach you
 | Weeks | This repo becomes |
 |---|---|
 | 1–4 | Your personal site, then small JavaScript tools, then a React app that pulls live data |
-| 5–8 | A full-stack app with login and a database |
-| 9–16 | AI features: chat, documents (RAG), agents, evals |
-| 17–21 | Your capstone, and the "What I've shipped" list becomes your portfolio |
+| 5–8 | A Next.js + Tailwind full-stack app with API routes, login and a database |
+| 9–14 | AI features: model SDKs, documents (RAG), agents, evals |
+| 15–16 | Your part of a cross-track triad product |
+| 17–21 | The hackathon build, and the "What I've shipped" list becomes your portfolio |
 
 Week 4 onwards, start each new project in its own repo and link it from this page.
 
@@ -62,5 +63,5 @@ Week 4 onwards, start each new project in its own repo and link it from this pag
 <br>
 <img src="assets/mark.svg" alt="" width="40">
 <br>
-<sub>Women Techmakers Ethiopia · Talent Roadmap 2027 · Build · Ship · Show</sub>
+<sub>WTM Ethiopia × GDGoC BITS College · Talent Roadmap 2027 · Build · Ship · Show</sub>
 </div>
